@@ -1,222 +1,592 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Privacy Policy - LeadSnap Chrome Extension</title>
-    <style>
-        :root {
-            --primary: #6366f1;
-            --text: #1e293b;
-            --text-light: #64748b;
-            --bg: #ffffff;
-            --bg-alt: #f8fafc;
-            --border: #e2e8f0;
-        }
-        
-        * {
-            box-sizing: border-box;
-            margin: 0;
-            padding: 0;
-        }
-        
-        body {
-            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
-            line-height: 1.7;
-            color: var(--text);
-            background: var(--bg);
-        }
-        
-        .container {
-            max-width: 720px;
-            margin: 0 auto;
-            padding: 2rem 1.5rem;
-        }
-        
-        header {
-            text-align: center;
-            padding: 2rem 0 3rem;
-            border-bottom: 1px solid var(--border);
-            margin-bottom: 2rem;
-        }
-        
-        .logo {
-            width: 64px;
-            height: 64px;
-            background: linear-gradient(135deg, #6366f1, #8b5cf6);
-            border-radius: 16px;
-            margin: 0 auto 1rem;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-        }
-        
-        .logo svg {
-            width: 32px;
-            height: 32px;
-            fill: white;
-        }
-        
-        h1 {
-            font-size: 1.75rem;
-            font-weight: 700;
-            margin-bottom: 0.5rem;
-        }
-        
-        .updated {
-            color: var(--text-light);
-            font-size: 0.875rem;
-        }
-        
-        h2 {
-            font-size: 1.25rem;
-            font-weight: 600;
-            margin: 2rem 0 1rem;
-            color: var(--primary);
-        }
-        
-        h3 {
-            font-size: 1rem;
-            font-weight: 600;
-            margin: 1.5rem 0 0.75rem;
-        }
-        
-        p {
-            margin-bottom: 1rem;
-            color: var(--text);
-        }
-        
-        ul, ol {
-            margin: 0 0 1rem 1.5rem;
-        }
-        
-        li {
-            margin-bottom: 0.5rem;
-        }
-        
-        .highlight {
-            background: var(--bg-alt);
-            padding: 1rem 1.25rem;
-            border-radius: 8px;
-            border-left: 4px solid var(--primary);
-            margin: 1rem 0;
-        }
-        
-        .highlight p {
-            margin: 0;
-        }
-        
-        strong {
-            font-weight: 600;
-        }
-        
-        a {
-            color: var(--primary);
-            text-decoration: none;
-        }
-        
-        a:hover {
-            text-decoration: underline;
-        }
-        
-        footer {
-            margin-top: 3rem;
-            padding-top: 2rem;
-            border-top: 1px solid var(--border);
-            text-align: center;
-            color: var(--text-light);
-            font-size: 0.875rem;
-        }
-        
-        @media (max-width: 640px) {
-            .container {
-                padding: 1rem;
-            }
-            
-            h1 {
-                font-size: 1.5rem;
-            }
-        }
-    </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LeadSnap - Local Lead Capture &amp; Simple CRM Extension (Chrome &amp; Firefox)</title>
+  <meta name="description" content="LeadSnap is a local-first Chrome and Firefox extension that lets freelancers capture leads from any webpage via right-click, manage a 5-stage pipeline, and export UTF-8 CSV or JSON without a CRM account. Free up to 25 leads; Pro $9 once.">
+  <link rel="canonical" href="https://benthepythondev00.github.io/leadsnap-extension/">
+  <link rel="icon" href="./favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" href="./assets/128.png">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="LeadSnap - Local Lead Capture &amp; Simple CRM for Freelancers">
+  <meta property="og:description" content="Right-click selected text on any page to save leads locally in Chrome or Firefox. 5-stage pipeline, CSV/JSON export, no CRM account required.">
+  <meta property="og:url" content="https://benthepythondev00.github.io/leadsnap-extension/">
+  <meta property="og:image" content="https://benthepythondev00.github.io/leadsnap-extension/assets/store-2-pipeline.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="LeadSnap - Local Lead Capture &amp; Simple CRM for Freelancers">
+  <meta name="twitter:description" content="Capture leads from any webpage with one right-click. Free up to 25 leads after 7-day Pro trial; Pro $9 once.">
+  <meta name="twitter:image" content="https://benthepythondev00.github.io/leadsnap-extension/assets/store-2-pipeline.png">
+  <!-- Google Tag Manager -->
+  <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+  new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+  j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+  'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+  })(window,document,'script','dataLayer','GTM-PQG7BMFT');</script>
+  <!-- End Google Tag Manager -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@600;700;800&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "LeadSnap - Lead Capture & Simple CRM for Freelancers",
+    "applicationCategory": "BusinessApplication",
+    "applicationSubCategory": "BrowserApplication",
+    "operatingSystem": "Chrome, Firefox, Microsoft Edge, Opera",
+    "softwareVersion": "1.0.9",
+    "url": "https://benthepythondev00.github.io/leadsnap-extension/",
+    "downloadUrl": "https://chromewebstore.google.com/detail/gbcdideigiiielaaiddamlbdomncabfk",
+    "screenshot": [
+      "https://benthepythondev00.github.io/leadsnap-extension/assets/store-1-capture.png",
+      "https://benthepythondev00.github.io/leadsnap-extension/assets/store-2-pipeline.png",
+      "https://benthepythondev00.github.io/leadsnap-extension/assets/store-3-followup.png",
+      "https://benthepythondev00.github.io/leadsnap-extension/assets/store-4-export.png",
+      "https://benthepythondev00.github.io/leadsnap-extension/assets/store-5-noaccount.png"
+    ],
+    "description": "Local-first lead capture and simple 5-stage CRM extension for freelancers. Highlight contact text on any webpage, right-click Add to LeadSnap, track follow-ups, and export UTF-8 CSV or JSON with no CRM account.",
+    "offers": [
+      {
+        "@type": "Offer",
+        "name": "Free",
+        "price": "0",
+        "priceCurrency": "USD",
+        "description": "7-day Pro trial with no card, then up to 25 saved leads with pipeline, search, notes, tags, and CSV/JSON export."
+      },
+      {
+        "@type": "Offer",
+        "name": "Pro Lifetime",
+        "price": "9.00",
+        "priceCurrency": "USD",
+        "description": "Unlimited leads, duplicate merge, email templates, follow-up reminders, deal value/address fields, and custom webhook push via one-time Stripe payment."
+      },
+      {
+        "@type": "Offer",
+        "name": "Pro Monthly",
+        "price": "4.99",
+        "priceCurrency": "USD",
+        "description": "All Pro features billed monthly via Stripe Checkout."
+      }
+    ],
+    "author": {
+      "@type": "Person",
+      "name": "Ben",
+      "email": "mailto:benthepythondev0@gmail.com"
+    }
+  }
+  </script>
+  <style>
+    :root {
+      --bg: #f6f8fb;
+      --surface: #ffffff;
+      --surface-tint: #ebf0f7;
+      --surface-dark: #151922;
+      --ink: #101623;
+      --ink-secondary: #394457;
+      --ink-muted: #586479;
+      --accent: #1d4ed8;
+      --accent-hover: #1e40af;
+      --accent-soft: #dbeafe;
+      --accent-ink: #1e3a8a;
+      --border: #d7dfe9;
+      --font-display: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      --font-body: 'Source Sans 3', -apple-system, BlinkMacSystemFont, sans-serif;
+      --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+      --max-w: 1140px;
+      --gutter: clamp(20px, 4vw, 40px);
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; background: var(--bg); color: var(--ink); }
+    body {
+      margin: 0;
+      font-family: var(--font-body);
+      font-size: 17px;
+      line-height: 1.62;
+      color: var(--ink);
+      background: var(--bg);
+      -webkit-font-smoothing: antialiased;
+    }
+    ::selection { background: var(--accent-soft); color: var(--accent-ink); }
+    :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+    a { color: var(--accent); text-underline-offset: 3px; }
+    a:hover { color: var(--accent-hover); }
+    img { max-width: 100%; height: auto; display: block; }
+    code {
+      font-family: var(--font-mono);
+      font-size: 0.88em;
+      background: var(--surface-tint);
+      padding: 2px 6px;
+      border-radius: 3px;
+    }
+
+    .skip-link {
+      position: absolute;
+      left: -9999px;
+      background: var(--ink);
+      color: #ffffff;
+      padding: 10px 16px;
+      font-weight: 600;
+      z-index: 100;
+    }
+    .skip-link:focus { left: 16px; top: 16px; }
+
+    .wrap {
+      width: min(var(--max-w), calc(100% - var(--gutter) * 2));
+      margin-inline: auto;
+    }
+
+    .site-header {
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 40;
+    }
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      min-height: 68px;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      color: var(--ink);
+      font-family: var(--font-display);
+      font-weight: 800;
+      font-size: 1.125rem;
+      letter-spacing: -0.02em;
+    }
+    .brand img { width: 28px; height: 28px; border-radius: 6px; }
+    .site-nav { display: flex; align-items: center; gap: 24px; }
+    .site-nav a {
+      color: var(--ink-secondary);
+      text-decoration: none;
+      font-size: 0.96rem;
+      font-weight: 600;
+    }
+    .site-nav a:hover { color: var(--ink); }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 44px;
+      padding: 0 20px;
+      border-radius: 4px;
+      font-family: var(--font-display);
+      font-size: 0.94rem;
+      font-weight: 700;
+      text-decoration: none;
+      border: 2px solid transparent;
+      transition: background-color 180ms ease, color 180ms ease;
+    }
+    .btn-primary { background: var(--accent); color: #ffffff; }
+    .btn-primary:hover { background: var(--accent-hover); color: #ffffff; }
+    .btn-secondary { background: var(--surface); color: var(--ink); border-color: var(--ink); }
+    .btn-secondary:hover { background: var(--ink); color: #ffffff; }
+    .site-nav .btn-primary { min-height: 40px; padding: 0 16px; font-size: 0.88rem; color: #ffffff; }
+
+    .hero {
+      background: var(--surface);
+      padding: clamp(44px, 6vw, 84px) 0 clamp(48px, 6vw, 76px);
+      border-bottom: 1px solid var(--border);
+    }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+      gap: clamp(28px, 5vw, 56px);
+      align-items: center;
+    }
+    h1 {
+      margin: 0 0 20px;
+      font-family: var(--font-display);
+      font-size: clamp(2.2rem, 3.9vw, 3.35rem);
+      line-height: 1.06;
+      letter-spacing: -0.035em;
+      font-weight: 800;
+      text-wrap: balance;
+    }
+    .hero-sub {
+      margin: 0 0 28px;
+      font-size: 1.14rem;
+      color: var(--ink-secondary);
+      max-width: 56ch;
+    }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 22px; }
+    .hero-guide-link {
+      font-size: 0.96rem;
+      color: var(--ink-secondary);
+      margin: 0;
+    }
+    .hero-frame {
+      background: var(--surface-dark);
+      padding: 12px;
+      border-radius: 6px;
+    }
+    .hero-frame img { width: 100%; border-radius: 3px; }
+
+    .band { padding: clamp(56px, 7vw, 88px) 0; }
+    .band-white { background: var(--surface); }
+    .band-tint { background: var(--surface-tint); }
+    .band-dark { background: var(--surface-dark); color: #f8fafc; }
+    .band-dark h2, .band-dark h3 { color: #ffffff; }
+    .band-dark p { color: #cbd5e1; }
+    .band-dark a { color: #93c5fd; }
+
+    h2 {
+      margin: 0 0 18px;
+      font-family: var(--font-display);
+      font-size: clamp(1.65rem, 2.8vw, 2.3rem);
+      line-height: 1.12;
+      letter-spacing: -0.03em;
+      font-weight: 800;
+      text-wrap: balance;
+    }
+    h3 {
+      margin: 0 0 10px;
+      font-family: var(--font-display);
+      font-size: 1.18rem;
+      font-weight: 700;
+    }
+    .section-intro {
+      margin: 0 0 32px;
+      max-width: 64ch;
+      color: var(--ink-secondary);
+      font-size: 1.06rem;
+    }
+
+    .showcase-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 32px;
+    }
+    .showcase-item figure {
+      margin: 0 0 14px;
+      background: var(--surface-dark);
+      padding: 10px;
+      border-radius: 6px;
+    }
+    .showcase-item img { width: 100%; border-radius: 3px; }
+    .showcase-item p { margin: 0; color: var(--ink-secondary); font-size: 0.98rem; }
+
+    .plans-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 28px;
+    }
+    .plan-box {
+      background: var(--surface);
+      padding: 30px;
+      border-radius: 6px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .plan-box.is-pro {
+      background: var(--surface-dark);
+      color: #f8fafc;
+    }
+    .plan-box.is-pro h3, .plan-box.is-pro .plan-price { color: #ffffff; }
+    .plan-box.is-pro li, .plan-box.is-pro p { color: #cbd5e1; }
+    .plan-price {
+      font-family: var(--font-display);
+      font-size: 2rem;
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      font-variant-numeric: tabular-nums;
+      margin: 8px 0 14px;
+    }
+    .plan-box ul { margin: 0 0 24px; padding-left: 18px; }
+    .plan-box li { margin-bottom: 8px; }
+
+    .guide-banner {
+      display: grid;
+      grid-template-columns: minmax(0, 1.3fr) minmax(0, 0.7fr);
+      gap: 28px;
+      align-items: center;
+    }
+    .guide-banner-cta {
+      display: flex;
+      justify-content: flex-end;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .btn-light { background: #ffffff; color: var(--ink); }
+    .btn-light:hover { background: var(--accent-soft); color: var(--accent-ink); }
+
+    /* Privacy policy prose */
+    .privacy-wrap {
+      max-width: 74ch;
+    }
+    .privacy-wrap h3 {
+      margin-top: 28px;
+      font-size: 1.12rem;
+      color: var(--ink);
+    }
+    .privacy-wrap p, .privacy-wrap li {
+      color: var(--ink-secondary);
+    }
+    .privacy-wrap ul, .privacy-wrap ol {
+      padding-left: 22px;
+      margin: 0 0 16px;
+    }
+    .privacy-wrap li { margin-bottom: 6px; }
+    .privacy-summary {
+      background: var(--surface-tint);
+      padding: 18px 22px;
+      border-radius: 6px;
+      margin: 20px 0 24px;
+      color: var(--ink);
+    }
+
+    .site-footer {
+      background: var(--surface);
+      border-top: 1px solid var(--border);
+      padding: 36px 0;
+      font-size: 0.92rem;
+      color: var(--ink-muted);
+    }
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+    }
+    .footer-links { display: flex; flex-wrap: wrap; gap: 20px; }
+    .footer-links a { color: var(--ink-secondary); text-decoration: none; font-weight: 600; }
+    .footer-links a:hover { color: var(--accent); text-decoration: underline; }
+
+    @media (max-width: 900px) {
+      .hero-grid, .showcase-grid, .plans-grid, .guide-banner {
+        grid-template-columns: 1fr;
+      }
+      .guide-banner-cta { justify-content: flex-start; }
+    }
+    @media (max-width: 640px) {
+      .site-nav a:not(.btn) { display: none; }
+    }
+  </style>
 </head>
 <body>
-    <div class="container">
-        <header>
-            <div class="logo">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                    <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
-                    <circle cx="9" cy="7" r="4"/>
-                    <path d="M23 21v-2a4 4 0 0 0-3-3.87"/>
-                    <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
-                </svg>
+  <!-- Google Tag Manager (noscript) -->
+  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-PQG7BMFT"
+  height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+  <!-- End Google Tag Manager (noscript) -->
+
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="./">
+        <img src="./assets/128.png" alt="LeadSnap icon" width="28" height="28">
+        <span>LeadSnap</span>
+      </a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="./no-crm-lead-capture/">Comparison Guide</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#privacy">Privacy Policy</a>
+        <a href="https://benthepythondev00.github.io/quicksave-extension/">QuickSave</a>
+        <a class="btn btn-primary" href="https://chromewebstore.google.com/detail/gbcdideigiiielaaiddamlbdomncabfk">Add to Chrome</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <h1>Capture leads from any webpage without a CRM account</h1>
+          <p class="hero-sub">
+            LeadSnap is a local-first Chrome and Firefox extension for freelancers and solo sellers. Highlight contact details on any site, right-click <strong>Add to LeadSnap</strong>, track five pipeline stages, and export UTF-8 CSV or JSON. Free up to 25 leads after a 7-day Pro trial; Pro is $9 once or $4.99/month.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="https://chromewebstore.google.com/detail/gbcdideigiiielaaiddamlbdomncabfk">Install for Chrome</a>
+            <a class="btn btn-secondary" href="https://addons.mozilla.org/firefox/addon/leadsnap-lead-capture-crm-for-/">Install for Firefox</a>
+          </div>
+          <p class="hero-guide-link">
+            Comparing options? Read our verified 2026 breakdown: <a href="./no-crm-lead-capture/">How to Capture Freelance Leads Without Paying for a CRM (LeadSnap vs folkX vs OnePageCRM)</a>.
+          </p>
+        </div>
+        <div class="hero-frame">
+          <img src="./assets/store-2-pipeline.png" width="1280" height="800" alt="LeadSnap extension popup showing a 5-stage freelance lead pipeline over a company team directory">
+        </div>
+      </div>
+    </section>
+
+    <section class="band band-tint">
+      <div class="wrap">
+        <h2>Everything you need in the toolbar popup</h2>
+        <p class="section-intro">
+          Built for speed on real webpages: no fragile DOM scraping, no cloud workspace login, and full ownership of your contact files.
+        </p>
+        <div class="showcase-grid">
+          <article class="showcase-item">
+            <figure>
+              <img src="./assets/store-1-capture.png" width="1280" height="800" loading="lazy" alt="Right-click Add to LeadSnap context menu over selected contact block">
+            </figure>
+            <h3>Right-click capture on any site</h3>
+            <p>Highlight a name, email, phone number, company, or LinkedIn URL on any page. LeadSnap parses each field and saves the source URL automatically.</p>
+          </article>
+          <article class="showcase-item">
+            <figure>
+              <img src="./assets/store-3-followup.png" width="1280" height="800" loading="lazy" alt="Follow-up date reminder, deal value, and address fields inside LeadSnap">
+            </figure>
+            <h3>Follow-up reminders and templates</h3>
+            <p>Set follow-up dates with browser notifications and a due badge, track deal value, and open pre-filled Gmail templates with lead tokens.</p>
+          </article>
+          <article class="showcase-item">
+            <figure>
+              <img src="./assets/store-4-export.png" width="1280" height="800" loading="lazy" alt="Export Leads screen with CSV and JSON preview">
+            </figure>
+            <h3>UTF-8 CSV and JSON export</h3>
+            <p>Download Excel-ready UTF-8 BOM CSV or full JSON backups anytime, or send leads to your own Zapier, Make, or n8n webhook in Pro.</p>
+          </article>
+          <article class="showcase-item">
+            <figure>
+              <img src="./assets/store-5-noaccount.png" width="1280" height="800" loading="lazy" alt="LeadSnap Recent leads list showing local browser storage with no login">
+            </figure>
+            <h3>Local storage and duplicate merge</h3>
+            <p>Leads stay in your browser storage, never on a third-party server. Pro adds a one-click duplicate finder by email, profile URL, or name and company.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="pricing" class="band band-white">
+      <div class="wrap">
+        <h2>Simple pricing: free up to 25 leads, or $9 once</h2>
+        <p class="section-intro">
+          Every new install includes a 7-day Pro trial automatically with no credit card and no account. After seven days, keep using Free or unlock Pro directly through Stripe Checkout.
+        </p>
+        <div class="plans-grid">
+          <div class="plan-box">
+            <div>
+              <h3>Free</h3>
+              <div class="plan-price">$0</div>
+              <p>Permanent local capture for light pipelines.</p>
+              <ul>
+                <li>7-day automatic Pro trial on install (no card)</li>
+                <li>Up to 25 saved leads forever (always editable and exportable)</li>
+                <li>Right-click text parsing on any webpage</li>
+                <li>5-stage pipeline (New, Contacted, Proposal, Won, Lost)</li>
+                <li>Instant search, notes, tags, UTF-8 CSV and JSON export</li>
+              </ul>
             </div>
-        <h1>Privacy Policy</h1>
-        <p class="updated">LeadSnap Chrome Extension • Last updated: November 20, 2026</p>
-        </header>
-        <main>
+            <a class="btn btn-secondary" href="https://chromewebstore.google.com/detail/gbcdideigiiielaaiddamlbdomncabfk">Install Free Extension</a>
+          </div>
+          <div class="plan-box is-pro">
+            <div>
+              <h3>LeadSnap Pro</h3>
+              <div class="plan-price">$9 once &middot; or $4.99/mo</div>
+              <p>Unlocked in Settings via Stripe Checkout, restorable by email on any browser.</p>
+              <ul>
+                <li>Unlimited saved leads locally in your browser</li>
+                <li>Duplicate finder with one-click merge</li>
+                <li>Email outreach templates opened in Gmail or your mail app</li>
+                <li>Follow-up reminder notifications and due-count toolbar badge</li>
+                <li>One-click JSON push to your own Zapier, Make, or n8n webhook</li>
+                <li>Deal value and street address fields</li>
+              </ul>
+            </div>
+            <a class="btn btn-light" href="./no-crm-lead-capture/#calculator">Compare against folkX &amp; OnePageCRM</a>
+          </div>
+        </div>
+      </div>
+    </section>
 
-        <h2>Who we are</h2>
-        <p>LeadSnap (Lead Capture &amp; Simple CRM for Freelancers) is a Chrome extension made by Ben, an independent developer. You can find it on the <a href="https://chromewebstore.google.com/detail/gbcdideigiiielaaiddamlbdomncabfk">Chrome Web Store</a>.</p>
+    <section class="band band-dark">
+      <div class="wrap guide-banner">
+        <div>
+          <h2>Read the full 2026 no-CRM lead capture guide</h2>
+          <p>See verified pricing for LeadSnap, folkX ($24 to $48/user/mo), and OnePageCRM (&euro;8.95 to &euro;25.95/user/mo), try the 12-month cost calculator, and review our CSV backup workflow.</p>
+        </div>
+        <div class="guide-banner-cta">
+          <a class="btn btn-light" href="./no-crm-lead-capture/">Read Comparison Guide</a>
+        </div>
+      </div>
+    </section>
 
-        <div class="highlight">
-            <p><strong>In short:</strong> your leads stay in your browser. We have no server, no account system and no access to them.</p>
+    <section id="privacy" class="band band-white">
+      <div class="wrap privacy-wrap">
+        <h2>Privacy Policy</h2>
+        <p><strong>LeadSnap Browser Extension</strong> &middot; Last updated: December 6, 2026</p>
+
+        <div class="privacy-summary">
+          <strong>Key point:</strong> All lead records you save stay locally on your device in browser extension storage. We never collect, sell, transmit, or have access to your leads or browsing history.
         </div>
 
-        <h2>What we collect</h2>
-        <p>LeadSnap stores the following in your browser using Chrome's local storage (<strong>chrome.storage.local</strong>):</p>
-        <ul>
-            <li><strong>Leads you save:</strong> name, email address, phone number, company, LinkedIn profile URL, website URL, address, deal value, follow-up date, notes, tags, status (New, Contacted, Proposal, Won, Lost) and the source URL of the page you captured it from.</li>
-            <li><strong>Settings:</strong> your preferences, including when you last exported a backup.</li>
-            <li><strong>leadsSaved counter:</strong> a number counting the leads you have saved.</li>
-            <li><strong>reviewAsk flag:</strong> records whether you answered the "rate LeadSnap" prompt ("later" or "done"). The prompt appears after your 5th saved lead, and once more at 25 if you chose "Not now". Then it stops.</li>
-        </ul>
-        <p>All of this stays on your device. Nothing is stored in sync storage or on a server of ours. We do not use analytics, ads or tracking.</p>
+        <h3>What data is stored locally</h3>
+        <p>LeadSnap stores only the information you explicitly choose to capture or enter: lead names, email addresses, phone numbers, company names, LinkedIn profile URLs, website URLs, deal values, addresses, follow-up dates, notes, tags, pipeline status, source page URLs, and your extension preferences.</p>
 
-        <h2>Why we collect it</h2>
-        <ul>
-            <li>Your leads and settings are stored so the extension can show, organize, export and remind you about them.</li>
-            <li>The leadsSaved counter and the reviewAsk flag make sure the rating prompt shows at most twice and then stops.</li>
-        </ul>
+        <h3>How data is stored</h3>
+        <p>All data is saved locally on your computer using the browser's built-in extension storage API (<code>chrome.storage.local</code> in Chrome, Edge, and Opera; local WebExtension storage in Firefox). Your leads never leave your browser on their own, are never uploaded to a LeadSnap server, and are removed automatically if you uninstall the extension.</p>
 
-        <h2>Permissions</h2>
-        <ul>
-            <li><strong>storage:</strong> to keep your data in your browser.</li>
-            <li><strong>contextMenus:</strong> to add the "Add to LeadSnap" right-click option.</li>
-            <li><strong>activeTab:</strong> to read the selected text and page URL when you capture a lead.</li>
-            <li><strong>notifications and alarms:</strong> to confirm a saved lead and, in Pro, to remind you of a follow-up at the time you set.</li>
-        </ul>
+        <h3>Permissions explained</h3>
+        <ol>
+          <li><strong>storage:</strong> Saves your leads, settings, and local capture state in browser storage.</li>
+          <li><strong>contextMenus:</strong> Adds the "Add to LeadSnap" option when you right-click selected text.</li>
+          <li><strong>activeTab:</strong> Reads only the text you selected and the page URL at the moment you click "Add to LeadSnap".</li>
+          <li><strong>notifications:</strong> Confirms saved leads and delivers Pro follow-up reminders.</li>
+          <li><strong>alarms:</strong> Triggers scheduled follow-up reminders and refreshes the due-follow-ups toolbar badge.</li>
+          <li><strong>Optional host access (Pro webhook only):</strong> Nothing is granted at install. If you enter a Zapier, Make, or n8n webhook URL in Settings, the browser asks for permission to that single host so LeadSnap can POST JSON only when you click Send.</li>
+          <li><strong>Content script:</strong> Displays only the local "Lead captured" toast after you save; it reads nothing in the background.</li>
+        </ol>
 
-        <h2>Sharing</h2>
-        <p>Your leads, settings, counter and flag are never sent anywhere. Nobody receives them, including us.</p>
-        <p>LeadSnap Pro is sold through Stripe Checkout. The extension keeps a random install key and asks our license check (income.45-81-7-108.nip.io) only whether that key, or the email you enter to restore a purchase, has an active Pro purchase. The check keeps a one-way hash of the key and of the checkout email, never your leads. Payment details go to Stripe, not to us; see <a href="https://stripe.com/privacy">stripe.com/privacy</a>. The free version uses no third-party service. The Chrome Web Store handles installs and updates under Google's own policies.</p>
-        <p>We do not sell your data.</p>
+        <h3>Third-party services and Pro licensing</h3>
+        <p>The free version of LeadSnap makes no external network calls. LeadSnap Pro is purchased through Stripe Checkout (<a href="https://stripe.com/privacy" target="_blank" rel="noopener noreferrer">stripe.com/privacy</a>). To check whether Pro is active, the extension sends only a random install key (or the checkout email you enter when restoring Pro on another browser) to our license verification endpoint (<code>income.146-59-68-85.nip.io/licenses/verify</code>). The license check stores one-way hashes of the key and checkout email, never your lead records.</p>
 
-        <h2>How long we keep it</h2>
-        <p>Your leads, settings, counter and flag stay in your browser until you delete them or remove LeadSnap. Removing the extension deletes all of it.</p>
+        <h3>Your rights and contact</h3>
+        <p>Because your leads remain exclusively on your own device, you can view, edit, export (CSV/JSON), or delete all data directly inside the extension at any time. For privacy or support questions, email <a href="mailto:benthepythondev0@gmail.com">benthepythondev0@gmail.com</a>.</p>
+      </div>
+    </section>
+  </main>
 
-        <h2>Your rights</h2>
-        <ul>
-            <li><strong>Access:</strong> you can view all your leads in the extension popup and export them as CSV or JSON.</li>
-            <li><strong>Deletion:</strong> delete single leads at any time, use "Clear all leads" in Settings, or uninstall LeadSnap.</li>
-            <li><strong>Contact:</strong> for any privacy question or request, email us at the address below.</li>
-        </ul>
-        <p>Because we hold no copy of your data, you can exercise your rights under GDPR, CCPA or similar laws directly in the extension.</p>
-
-        <h2>Children</h2>
-        <p>LeadSnap is a tool for freelancers and is not directed at children under 13. We do not knowingly collect data from children, and we hold no data at all, since everything stays in the user's own browser.</p>
-
-        <h2>Changes to this policy</h2>
-        <p>If LeadSnap's data use changes, we will update this page and change the "Last updated" date at the top.</p>
-
-        <h2>Contact</h2>
-        <p>Ben, developer of LeadSnap<br>Email: <a href="mailto:benthepythondev0@gmail.com">benthepythondev0@gmail.com</a><br>Policy page: <a href="https://benthepythondev00.github.io/leadsnap-extension/">https://benthepythondev00.github.io/leadsnap-extension/</a></p>
-
-        </main>
-
-        <footer>
-            <p>&copy; 2026 LeadSnap.</p>
-            <p><a href="https://github.com/benthepythondev00/leadsnap-extension">View on GitHub</a></p>
-        </footer>
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div>&copy; 2026 LeadSnap &middot; Independent Chrome &amp; Firefox Extension</div>
+      <div class="footer-links">
+        <a href="./no-crm-lead-capture/">No-CRM Lead Capture Guide</a>
+        <a href="https://benthepythondev00.github.io/quicksave-extension/">QuickSave Clipboard Manager</a>
+        <a href="https://chromewebstore.google.com/detail/gbcdideigiiielaaiddamlbdomncabfk">Chrome Web Store</a>
+        <a href="https://addons.mozilla.org/firefox/addon/leadsnap-lead-capture-crm-for-/">Firefox Add-ons</a>
+        <a href="https://github.com/benthepythondev00/leadsnap-extension">GitHub</a>
+      </div>
     </div>
+  </footer>
+
+  <script>
+    (function () {
+      var params = new URLSearchParams(window.location.search);
+      var keys = ['gclid', 'utm_source', 'utm_medium', 'utm_campaign', 'utm_term', 'utm_content'];
+      var stored = {};
+      try { stored = JSON.parse(sessionStorage.getItem('ls_attribution') || '{}'); } catch (e) {}
+      var updated = false;
+      keys.forEach(function (k) { var v = params.get(k); if (v) { stored[k] = v; updated = true; } });
+      if (updated) {
+        try {
+          sessionStorage.setItem('ls_attribution', JSON.stringify(stored));
+          document.cookie = 'ls_attribution=' + encodeURIComponent(JSON.stringify(stored)) + '; path=/; max-age=2592000; SameSite=Lax';
+        } catch (e) {}
+      }
+      if (Object.keys(stored).length > 0) {
+        document.querySelectorAll('a[href]').forEach(function (a) {
+          try {
+            var u = new URL(a.href, window.location.href);
+            if (u.hostname === window.location.hostname || u.hostname.indexOf('buy.stripe.com') !== -1) {
+              keys.forEach(function (k) { if (stored[k] && !u.searchParams.has(k)) u.searchParams.set(k, stored[k]); });
+              a.href = u.toString();
+            }
+          } catch (e) {}
+        });
+      }
+    })();
+  </script>
 </body>
 </html>
