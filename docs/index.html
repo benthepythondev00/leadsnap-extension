@@ -218,18 +218,34 @@
       color: var(--ink-secondary);
       max-width: 56ch;
     }
-    .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 22px; }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-block: 18px; }
     .hero-guide-link {
       font-size: 0.96rem;
       color: var(--ink-secondary);
       margin: 0;
     }
     .hero-frame {
-      background: var(--surface-dark);
-      padding: 12px;
-      border-radius: 6px;
+      width: min(100%, 380px);
+      margin: 0 auto;
     }
-    .hero-frame img { width: 100%; border-radius: 3px; }
+    /* Show the 760 × 786 dialog centered inside the original popup capture. */
+    .lead-dialog {
+      aspect-ratio: 760 / 786;
+      overflow: hidden;
+      border-radius: 12px;
+      box-shadow: 0 0 0 1px var(--border), 0 12px 32px rgb(15 23 42 / 10%);
+    }
+    .lead-dialog img {
+      max-width: none;
+      width: calc(100% * 840 / 760);
+      transform: translate(-4.76%, -12.3%);
+    }
+    .hero-frame figcaption {
+      margin-top: 16px;
+      color: var(--ink-secondary);
+      font-size: 0.96rem;
+      text-align: center;
+    }
 
     .band { padding: clamp(56px, 7vw, 88px) 0; }
     .band-white { background: var(--surface); }
@@ -371,6 +387,10 @@
     }
     @media (max-width: 640px) {
       .site-nav a:not(.btn) { display: none; }
+      .hero { padding-block: 28px 36px; }
+      .hero-sub { font-size: 1rem; margin-bottom: 14px; }
+      .hero-actions { margin-bottom: 0; }
+      .hero-actions .btn { flex: 1; padding-inline: 8px; text-align: center; }
     }
   </style>
 </head>
@@ -402,21 +422,24 @@
     <section class="hero">
       <div class="wrap hero-grid">
         <div>
-          <h1>Capture leads from any webpage without a CRM account</h1>
+          <h1>Save a lead with a right-click</h1>
           <p class="hero-sub">
-            LeadSnap is a local-first Chrome and Firefox extension for freelancers and solo sellers. Highlight contact details on any site, right-click <strong>Add to LeadSnap</strong>, track five pipeline stages, and export UTF-8 CSV or JSON. Free up to 25 leads after a 7-day Pro trial; Pro is $9 once or $4.99/month.
+            Highlight contact details on any page and choose <strong>Add to LeadSnap</strong> from the right-click menu. Check the fields and click <strong>Save Lead</strong>.
+          </p>
+          <p class="hero-guide-link">
+            No CRM account needed. Save up to 25 leads free after a 7-day Pro trial. Pro is $9 once or $4.99/month.
           </p>
           <div class="hero-actions">
             <a class="btn btn-primary" href="https://chromewebstore.google.com/detail/gbcdideigiiielaaiddamlbdomncabfk">Install for Chrome</a>
             <a class="btn btn-secondary" href="https://addons.mozilla.org/firefox/addon/leadsnap-lead-capture-crm-for-/">Install for Firefox</a>
           </div>
-          <p class="hero-guide-link">
-            Comparing options? Read our verified 2026 breakdown: <a href="./no-crm-lead-capture/">How to Capture Freelance Leads Without Paying for a CRM (LeadSnap vs folkX vs OnePageCRM)</a>.
-          </p>
         </div>
-        <div class="hero-frame">
-          <img src="./assets/store-2-pipeline.png" width="1280" height="800" alt="LeadSnap extension popup showing a 5-stage freelance lead pipeline over a company team directory">
-        </div>
+        <figure class="hero-frame">
+          <div class="lead-dialog">
+            <img src="./assets/edit-lead.png" width="840" height="1040" alt="LeadSnap’s Edit Lead form filled with Sarah Johnson’s name, email and phone number, with Save Lead at the bottom">
+          </div>
+          <figcaption>Sample lead · Open Sarah’s saved record to set a follow-up reminder.</figcaption>
+        </figure>
       </div>
     </section>
 
